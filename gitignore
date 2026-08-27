@@ -1,0 +1,81 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-infoStreamlit-based Machine Learning project k liye standard `.gitignore` file neeche di gayi hai. Direct copy-paste kar ke apni `.gitignore` file me save kar lein:
+
+```gitignore
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit Specific Files
+.streamlit/secrets.toml
+
+# Large Datasets & Raw Data
+data/
+*.csv
+*.xlsx
+*.parquet
+*.json
+*.sqlite3
+
+# Large ML Models & Weights
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pth
+*.pt
+*.bin
+*.pb
+*.hdf5
+models/
+saved_models/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDEs & Code Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment Variables & API Keys
+.env
+
+*.pkl
+.idea/
+.venv/
